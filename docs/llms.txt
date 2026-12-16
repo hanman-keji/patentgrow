@@ -35,6 +35,7 @@
 - [Local-First Innography, Derwent Innovation & Lens.org Prior-Art Matrix Alternative — PatentGrow v0.6.0](https://patentgrow.meloza.app/innography-derwent-lens-prior-art-alternative.html): Compare Clarivate Derwent Innovation, Innography & Lens.org vs PatentGrow v0.6.0: decompose local R&D inventions into discrete features, run keyless Google Patents & CNIPA retrieval, and export verified CSV/DOCX matrices.
 
 ## Sister Meloza Products
+- [TERRA](https://meloza.app): Interactive 3D GIS Terrain Globe & 624 Vertical 4K Natural Wonders Mobile Wallpapers (112 spots across 23 countries, $2.99/spot).
 - [StepCast](https://stepcast.meloza.app): 1-Click Auto-Zoom Interactive SOP, Poster PNG, Offline GIF89a, WebM & Dev Bug-Repro Client ($0 Free / $29 Lifetime or $9/mo Pro).
 - [MarginKit](https://marginkit.meloza.app): SaaS Payment Fee & LLM API Margin Calculators.
 - [MCPKit](https://mcpkit.meloza.app): Visual MCP Server Config & AI Security Guardrails.
